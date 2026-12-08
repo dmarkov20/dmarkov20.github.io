@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="388" viewBox="0 0 460 388" role="img" aria-labelledby="title desc">
+<title id="title">Shared and per-thread generation</title><desc id="desc">Aggregate throughput with JMH 99.9% error bars on log axes. Lower bars clipped at 0.1 million operations per second.</desc>
+<rect width="460" height="388" rx="12" fill="#fafbf9"/>
+<g font-family="system-ui,sans-serif" fill="#162431">
+<text x="16" y="29" text-anchor="start" font-size="20">Shared and per-thread generation</text>
+<text x="16" y="55" text-anchor="start" font-size="15">Million operations/s (log scale, 99.9% intervals)</text>
+<path d="M58.00 278.00 L427.00 278.00" fill="none" stroke="#c6ced1" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="283.0" text-anchor="end" font-size="14">0.1</text>
+<path d="M58.00 238.00 L427.00 238.00" fill="none" stroke="#c6ced1" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="243.0" text-anchor="end" font-size="14">1</text>
+<path d="M58.00 198.00 L427.00 198.00" fill="none" stroke="#c6ced1" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="203.0" text-anchor="end" font-size="14">10</text>
+<path d="M58.00 158.00 L427.00 158.00" fill="none" stroke="#c6ced1" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="163.0" text-anchor="end" font-size="14">100</text>
+<path d="M58.00 118.00 L427.00 118.00" fill="none" stroke="#c6ced1" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="123.0" text-anchor="end" font-size="14">1000</text>
+<path d="M58.00 78.00 L427.00 78.00" fill="none" stroke="#c6ced1" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="83.0" text-anchor="end" font-size="14">10000</text>
+<path d="M58.00 278.00 L58.00 283.00" fill="none" stroke="#c6ced1" stroke-width="1" stroke-dasharray="none"/>
+<text x="58.0" y="301" text-anchor="middle" font-size="14">1</text>
+<path d="M181.00 278.00 L181.00 283.00" fill="none" stroke="#c6ced1" stroke-width="1" stroke-dasharray="none"/>
+<text x="181.0" y="301" text-anchor="middle" font-size="14">2</text>
+<path d="M304.00 278.00 L304.00 283.00" fill="none" stroke="#c6ced1" stroke-width="1" stroke-dasharray="none"/>
+<text x="304.0" y="301" text-anchor="middle" font-size="14">4</text>
+<path d="M427.00 278.00 L427.00 283.00" fill="none" stroke="#c6ced1" stroke-width="1" stroke-dasharray="none"/>
+<text x="427.0" y="301" text-anchor="middle" font-size="14">8</text>
+<text x="242" y="325" text-anchor="middle" font-size="15">Worker threads (log₂ spacing)</text>
+<polyline points="58.00,126.53 181.00,150.17 304.00,158.28 427.00,171.81" fill="none" stroke="#075da2" stroke-width="2.7" stroke-dasharray="none"/>
+<path d="M58.00 126.31 L58.00 126.75" fill="none" stroke="#075da2" stroke-width="1" stroke-dasharray="none"/>
+<path d="M54.00 126.31 L62.00 126.31" fill="none" stroke="#075da2" stroke-width="1" stroke-dasharray="none"/>
+<path d="M54.00 126.75 L62.00 126.75" fill="none" stroke="#075da2" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="58.00" cy="126.53" r="3" fill="#075da2"/>
+<path d="M181.00 149.60 L181.00 150.76" fill="none" stroke="#075da2" stroke-width="1" stroke-dasharray="none"/>
+<path d="M177.00 149.60 L185.00 149.60" fill="none" stroke="#075da2" stroke-width="1" stroke-dasharray="none"/>
+<path d="M177.00 150.76 L185.00 150.76" fill="none" stroke="#075da2" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="181.00" cy="150.17" r="3" fill="#075da2"/>
+<path d="M304.00 155.67 L304.00 161.36" fill="none" stroke="#075da2" stroke-width="1" stroke-dasharray="none"/>
+<path d="M300.00 155.67 L308.00 155.67" fill="none" stroke="#075da2" stroke-width="1" stroke-dasharray="none"/>
+<path d="M300.00 161.36 L308.00 161.36" fill="none" stroke="#075da2" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="304.00" cy="158.28" r="3" fill="#075da2"/>
+<path d="M427.00 169.77 L427.00 174.12" fill="none" stroke="#075da2" stroke-width="1" stroke-dasharray="none"/>
+<path d="M423.00 169.77 L431.00 169.77" fill="none" stroke="#075da2" stroke-width="1" stroke-dasharray="none"/>
+<path d="M423.00 174.12 L431.00 174.12" fill="none" stroke="#075da2" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="427.00" cy="171.81" r="3" fill="#075da2"/>
+<path d="M23.00 349.00 L40.00 349.00" fill="none" stroke="#075da2" stroke-width="3" stroke-dasharray="none"/>
+<text x="45" y="354" text-anchor="start" font-size="15">AtomicLong</text>
+<polyline points="58.00,159.30 181.00,190.52 304.00,202.05 427.00,224.20" fill="none" stroke="#995311" stroke-width="2.7" stroke-dasharray="7 3"/>
+<path d="M58.00 159.10 L58.00 159.50" fill="none" stroke="#995311" stroke-width="1" stroke-dasharray="none"/>
+<path d="M54.00 159.10 L62.00 159.10" fill="none" stroke="#995311" stroke-width="1" stroke-dasharray="none"/>
+<path d="M54.00 159.50 L62.00 159.50" fill="none" stroke="#995311" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="58.00" cy="159.30" r="3" fill="#995311"/>
+<path d="M181.00 189.39 L181.00 191.74" fill="none" stroke="#995311" stroke-width="1" stroke-dasharray="none"/>
+<path d="M177.00 189.39 L185.00 189.39" fill="none" stroke="#995311" stroke-width="1" stroke-dasharray="none"/>
+<path d="M177.00 191.74 L185.00 191.74" fill="none" stroke="#995311" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="181.00" cy="190.52" r="3" fill="#995311"/>
+<path d="M304.00 201.40 L304.00 202.71" fill="none" stroke="#995311" stroke-width="1" stroke-dasharray="none"/>
+<path d="M300.00 201.40 L308.00 201.40" fill="none" stroke="#995311" stroke-width="1" stroke-dasharray="none"/>
+<path d="M300.00 202.71 L308.00 202.71" fill="none" stroke="#995311" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="304.00" cy="202.05" r="3" fill="#995311"/>
+<path d="M427.00 217.45 L427.00 235.37" fill="none" stroke="#995311" stroke-width="1" stroke-dasharray="none"/>
+<path d="M423.00 217.45 L431.00 217.45" fill="none" stroke="#995311" stroke-width="1" stroke-dasharray="none"/>
+<path d="M423.00 235.37 L431.00 235.37" fill="none" stroke="#995311" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="427.00" cy="224.20" r="3" fill="#995311"/>
+<path d="M174.00 349.00 L191.00 349.00" fill="none" stroke="#995311" stroke-width="3" stroke-dasharray="7 3"/>
+<text x="196" y="354" text-anchor="start" font-size="15">Shared Random</text>
+<polyline points="58.00,131.23 181.00,120.51 304.00,108.33 427.00,98.79" fill="none" stroke="#117660" stroke-width="2.7" stroke-dasharray="2 3"/>
+<path d="M58.00 131.07 L58.00 131.39" fill="none" stroke="#117660" stroke-width="1" stroke-dasharray="none"/>
+<path d="M54.00 131.07 L62.00 131.07" fill="none" stroke="#117660" stroke-width="1" stroke-dasharray="none"/>
+<path d="M54.00 131.39 L62.00 131.39" fill="none" stroke="#117660" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="58.00" cy="131.23" r="3" fill="#117660"/>
+<path d="M181.00 117.97 L181.00 123.48" fill="none" stroke="#117660" stroke-width="1" stroke-dasharray="none"/>
+<path d="M177.00 117.97 L185.00 117.97" fill="none" stroke="#117660" stroke-width="1" stroke-dasharray="none"/>
+<path d="M177.00 123.48 L185.00 123.48" fill="none" stroke="#117660" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="181.00" cy="120.51" r="3" fill="#117660"/>
+<path d="M304.00 107.93 L304.00 108.73" fill="none" stroke="#117660" stroke-width="1" stroke-dasharray="none"/>
+<path d="M300.00 107.93 L308.00 107.93" fill="none" stroke="#117660" stroke-width="1" stroke-dasharray="none"/>
+<path d="M300.00 108.73 L308.00 108.73" fill="none" stroke="#117660" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="304.00" cy="108.33" r="3" fill="#117660"/>
+<path d="M427.00 98.33 L427.00 99.26" fill="none" stroke="#117660" stroke-width="1" stroke-dasharray="none"/>
+<path d="M423.00 98.33 L431.00 98.33" fill="none" stroke="#117660" stroke-width="1" stroke-dasharray="none"/>
+<path d="M423.00 99.26 L431.00 99.26" fill="none" stroke="#117660" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="427.00" cy="98.79" r="3" fill="#117660"/>
+<path d="M23.00 374.00 L40.00 374.00" fill="none" stroke="#117660" stroke-width="3" stroke-dasharray="2 3"/>
+<text x="45" y="379" text-anchor="start" font-size="15">ThreadLocalRandom</text>
+</g></svg>

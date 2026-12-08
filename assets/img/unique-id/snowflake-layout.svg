@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="292" viewBox="0 0 460 292" role="img" aria-labelledby="title description">
+  <title id="title">Inside a 64-bit Snowflake ID</title><desc id="description">Ordered from most to least significant, the sign is bit 63, elapsed time bits 62 to 22, node bits 21 to 12, sequence bits 11 to 0.</desc>
+  <style>
+    text {font-family:system-ui,sans-serif;fill:#162431}
+    .title {font-size:22px;font-weight:700} .body,.label {font-size:16px}
+    .label {font-weight:600} .small {font-size:15px} .mono {font:17px ui-monospace,monospace}
+    .time {fill:#dcecff} .identity {fill:#c8ede1} .random {fill:#f9e3b1}
+    .sequence {fill:#eadcf4} .grey {fill:#e9edf0} .line {stroke:#516573;stroke-width:2;fill:none}
+  </style>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#516573"/></marker></defs>
+  <rect width="460" height="292" rx="12" fill="#fafbf9"/>
+  <text x="18" y="34" class="title" text-anchor="start">Inside a 64-bit Snowflake ID</text>
+  <text x="20" y="65" class="small" text-anchor="start">Bit position</text><text x="159" y="65" class="small" text-anchor="start">Field</text><text x="432" y="65" class="small" text-anchor="end">Width</text><rect x="15" y="76" width="430" height="36" rx="7" class="grey"/><text x="27" y="100" class="mono" text-anchor="start">63</text><text x="105" y="100" class="body" text-anchor="start">Sign = 0</text><text x="433" y="100" class="small" text-anchor="end">1 bit</text>
+<rect x="15" y="117" width="430" height="36" rx="7" class="time"/><text x="27" y="141" class="mono" text-anchor="start">62–22</text><text x="105" y="141" class="body" text-anchor="start">Milliseconds since epoch</text><text x="433" y="141" class="small" text-anchor="end">41 bits</text>
+<rect x="15" y="158" width="430" height="36" rx="7" class="identity"/><text x="27" y="182" class="mono" text-anchor="start">21–12</text><text x="105" y="182" class="body" text-anchor="start">Node number</text><text x="433" y="182" class="small" text-anchor="end">10 bits</text>
+<rect x="15" y="199" width="430" height="36" rx="7" class="sequence"/><text x="27" y="223" class="mono" text-anchor="start">11–0</text><text x="105" y="223" class="body" text-anchor="start">Local sequence</text><text x="433" y="223" class="small" text-anchor="end">12 bits</text><text x="18" y="269" class="body" text-anchor="start">At one node, 4,096 sequence values fit in each tick.</text>
+</svg>

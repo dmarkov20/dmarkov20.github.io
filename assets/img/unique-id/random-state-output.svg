@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="324" viewBox="0 0 460 324" role="img" aria-labelledby="title description">
+  <title id="title">Two draws from one Random</title><desc id="description">A 48-bit starting state determines the first long and its successor. Concatenating them encodes 128 bits.</desc>
+  <style>
+    text {font-family:system-ui,sans-serif;fill:#162431}
+    .title {font-size:22px;font-weight:700} .body,.label {font-size:16px}
+    .label {font-weight:600} .small {font-size:15px} .mono {font:17px ui-monospace,monospace}
+    .time {fill:#dcecff} .identity {fill:#c8ede1} .random {fill:#f9e3b1}
+    .sequence {fill:#eadcf4} .grey {fill:#e9edf0} .line {stroke:#516573;stroke-width:2;fill:none}
+  </style>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#516573"/></marker></defs>
+  <rect width="460" height="324" rx="12" fill="#fafbf9"/>
+  <text x="18" y="34" class="title" text-anchor="start">Two draws from one Random</text>
+  <rect x="18" y="56" width="180" height="51" rx="7" class="sequence"/><text x="108" y="87.5" class="label" text-anchor="middle">48-bit state</text><rect x="262" y="56" width="180" height="51" rx="7" class="sequence"/><text x="352" y="87.5" class="label" text-anchor="middle">Updated state</text><path d="M199 81 L257 81" class="line" marker-end="url(#arrow)"/><path d="M108 110 L108 151" class="line" marker-end="url(#arrow)"/><path d="M352 110 L352 151" class="line" marker-end="url(#arrow)"/><rect x="18" y="155" width="181" height="46" rx="7" class="random"/><text x="108.5" y="184" class="label" text-anchor="middle">First 64-bit long</text><rect x="261" y="155" width="181" height="46" rx="7" class="random"/><text x="351.5" y="184" class="label" text-anchor="middle">Next 64-bit long</text><path d="M108 201 L108 219" class="line"/><path d="M352 201 L352 219" class="line"/><path d="M108 219 L352 219" class="line"/><path d="M230 219 L230 240" class="line" marker-end="url(#arrow)"/><rect x="87" y="243" width="286" height="40" rx="7" class="grey"/><text x="230" y="269" class="label" text-anchor="middle">128-bit representation</text><text x="230" y="308" class="body" text-anchor="middle">At most 2⁴⁸ pairs across all initial states.</text>
+</svg>

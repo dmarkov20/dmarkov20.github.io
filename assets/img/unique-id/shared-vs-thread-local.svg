@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="364" viewBox="0 0 460 364" role="img" aria-labelledby="title description">
+  <title id="title">Where each thread writes</title><desc id="description">A shared AtomicLong serializes increments. Each thread can instead update its own random state, producing probabilistic identifiers.</desc>
+  <style>
+    text {font-family:system-ui,sans-serif;fill:#162431}
+    .title {font-size:22px;font-weight:700} .body,.label {font-size:16px}
+    .label {font-weight:600} .small {font-size:15px} .mono {font:17px ui-monospace,monospace}
+    .time {fill:#dcecff} .identity {fill:#c8ede1} .random {fill:#f9e3b1}
+    .sequence {fill:#eadcf4} .grey {fill:#e9edf0} .line {stroke:#516573;stroke-width:2;fill:none}
+  </style>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#516573"/></marker></defs>
+  <rect width="460" height="364" rx="12" fill="#fafbf9"/>
+  <text x="18" y="34" class="title" text-anchor="start">Where each thread writes</text>
+  <text x="18" y="64" class="label" text-anchor="start">One shared sequence</text><rect x="20" y="79" width="125" height="34" rx="7" class="grey"/><text x="82.5" y="102" class="label" text-anchor="middle">Thread 1</text><path d="M82 113 L193 149" class="line" marker-end="url(#arrow)"/>
+<rect x="167" y="79" width="125" height="34" rx="7" class="grey"/><text x="229.5" y="102" class="label" text-anchor="middle">Thread 2</text><path d="M229 113 L229 149" class="line" marker-end="url(#arrow)"/>
+<rect x="314" y="79" width="125" height="34" rx="7" class="grey"/><text x="376.5" y="102" class="label" text-anchor="middle">Thread 3</text><path d="M376 113 L265 149" class="line" marker-end="url(#arrow)"/><rect x="123" y="154" width="214" height="44" rx="7" class="sequence"/><text x="230" y="182" class="label" text-anchor="middle">AtomicLong</text><text x="18" y="235" class="label" text-anchor="start">One random state per worker</text><rect x="20" y="250" width="125" height="34" rx="7" class="grey"/><text x="82.5" y="273" class="label" text-anchor="middle">Thread 1</text><path d="M82 285 L82 309" class="line" marker-end="url(#arrow)"/><rect x="20" y="313" width="125" height="34" rx="7" class="random"/><text x="82.5" y="336" class="label" text-anchor="middle">RNG 1</text>
+<rect x="167" y="250" width="125" height="34" rx="7" class="grey"/><text x="229.5" y="273" class="label" text-anchor="middle">Thread 2</text><path d="M229 285 L229 309" class="line" marker-end="url(#arrow)"/><rect x="167" y="313" width="125" height="34" rx="7" class="random"/><text x="229.5" y="336" class="label" text-anchor="middle">RNG 2</text>
+<rect x="314" y="250" width="125" height="34" rx="7" class="grey"/><text x="376.5" y="273" class="label" text-anchor="middle">Thread 3</text><path d="M376 285 L376 309" class="line" marker-end="url(#arrow)"/><rect x="314" y="313" width="125" height="34" rx="7" class="random"/><text x="376.5" y="336" class="label" text-anchor="middle">RNG 3</text>
+</svg>
